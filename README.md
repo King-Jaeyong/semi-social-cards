@@ -1,6 +1,18 @@
 # Semi Social Cards
 
-An offline HTML renderer extracted from a semiconductor editorial workflow. A card scene uses normalized regions, an editorial safe margin and evidence IDs. Source links appear below the 1080 × 1350 composition for review.
+Turn a semiconductor process explanation into a portrait HTML social card whose claims link back to their source evidence. The offline Python renderer checks that elements stay inside the editorial safe margin and that every evidence ID resolves.
+
+## Synthetic preview
+
+The [example input](examples/card.json) produces a **1080 × 1350** trial-lot card with three process steps:
+
+1. Prepare wafer.
+2. Deposit test film.
+3. Measure thickness.
+
+The takeaway is “Compare thickness across wafer sites.” The example marks the claims with evidence ID **D1** and lists its link beneath the card. The example uses fictional content.
+
+## Render a card
 
 ```sh
 python -m unittest -v
