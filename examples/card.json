@@ -1,0 +1,67 @@
+{
+  "title": "Silicon trial lot",
+  "evidence": {
+    "D1": {
+      "label": "Synthetic demonstration reference",
+      "url": "https://example.org/"
+    }
+  },
+  "elements": [
+    {
+      "id": "heading",
+      "kind": "headline",
+      "text": "Trial lot design",
+      "region": [
+        0.09,
+        0.08,
+        0.82,
+        0.09
+      ],
+      "evidence": [
+        "D1"
+      ]
+    },
+    {
+      "id": "subtitle",
+      "kind": "subtitle",
+      "text": "Synthetic process card",
+      "region": [
+        0.09,
+        0.18,
+        0.82,
+        0.05
+      ],
+      "evidence": [
+        "D1"
+      ]
+    },
+    {
+      "id": "stack",
+      "kind": "diagram",
+      "text": "Prepare wafer\n↓\nDeposit test film\n↓\nMeasure thickness",
+      "region": [
+        0.09,
+        0.25,
+        0.82,
+        0.52
+      ],
+      "evidence": [
+        "D1"
+      ]
+    },
+    {
+      "id": "conclusion",
+      "kind": "takeaway",
+      "text": "Compare thickness across wafer sites.",
+      "region": [
+        0.09,
+        0.8,
+        0.82,
+        0.08
+      ],
+      "evidence": [
+        "D1"
+      ]
+    }
+  ]
+}
