@@ -20,3 +20,7 @@ python cards.py examples/card.json preview.html
 ```
 
 Open `preview.html` in a browser. The example is synthetic. The CLI handles local JSON and HTML. Production credentials, logos, provider integrations and publishing workflows are outside this extract. Requires Python 3.10+.
+
+## License
+
+MIT. See [LICENSE](LICENSE).
