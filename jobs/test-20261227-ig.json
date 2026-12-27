@@ -1,0 +1,30 @@
+{
+ "type": "instagram",
+ "not_after": "2026-12-27T15:23:44Z",
+ "post": {
+  "date": "2026-12-26",
+  "items": [
+   {
+    "label": "ChatGPT",
+    "title": "ChatGPT로 효과음과 연주곡을 만들 수 있습니다",
+    "fact": "원하는 소리를 글로 설명하면 만들어 줍니다. 노래와 가창은 안 됩니다. 모든 유료 요금제의 웹과 데스크톱에서 쓸 수 있고, Instant 모드에서는 안 됩니다.",
+    "good_for": "영상, 게임, 팟캐스트를 만드시는 분",
+    "source": "https://help.openai.com/en/articles/20001764-generating-sound-in-chatgpt-and-codex"
+   },
+   {
+    "label": "ChatGPT 음성",
+    "title": "ChatGPT 음성 대화에 새 모델이 나왔습니다. 무료 요금제도 포함됩니다",
+    "fact": "Free와 Go는 GPT-Live-1.2 Quip, Plus와 Pro는 GPT-Live-1.2를 씁니다. Plus와 Pro는 iOS와 안드로이드에서 실시간 카메라와 화면 공유도 됩니다.",
+    "good_for": "외국어 회화를 연습하거나 손을 쓰기 어려울 때 묻고 싶은 분",
+    "source": "https://openai.com/index/introducing-gpt-live-1-2/"
+   },
+   {
+    "label": "Claude",
+    "title": "Claude가 연결된 앱으로 파일을 보낼 수 있습니다",
+    "fact": "연결된 앱의 파일을 저장할 수도 있습니다. Pro, Max, Ultra에서 쓸 수 있고 Free에는 순차 적용 중입니다. 파일을 지원하는 커넥터에서만 됩니다.",
+    "good_for": "완성한 작업물을 클라우드 저장소로 옮기시는 분",
+    "source": "https://claude.com/changelog/files-now-work-with-connectors"
+   }
+  ]
+ }
+}
